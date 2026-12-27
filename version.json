@@ -1,0 +1,6 @@
+{
+  "versionCode": 14,
+  "versionName": "4.9.1",
+  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v4.9.1/MiConota_v4.9.1.apk",
+  "notes": "Auto-actualizador integrado en 1 toque + firma fija permanente + Motor GNSS Nivel 1 (Kalman ZUPT, Skyplot en vivo, Geoide EGM96, RINEX 3.04)."
+}
