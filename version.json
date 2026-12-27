@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "5.0",
-  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v5.0/MiConota_v5.0.apk",
-  "notes": "Nivel 2 Pro: Conexión Bluetooth directa a antenas GNSS/RTK + Cliente NTRIP (RTCM 3) + Altura de bastón + Error centimétrico ($GNGST) + Botón Fijar punto exterior y alerta bajo techo."
+  "versionCode": 16,
+  "versionName": "5.1",
+  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v5.1/MiConota_v5.1.apk",
+  "notes": "Estudio y Catálogo de Reportes: selección numerada en galería, organizador para ordenar y editar textos sin tocar las fotos, y 5 plantillas nativas (3 PDFs: Técnico, Comparativo Inicio/Final y Anexo Compacto 4/6 fotos + Word editable .docx + Excel .xlsx con miniaturas incrustadas)."
 }
