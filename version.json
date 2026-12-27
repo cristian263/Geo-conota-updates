@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "4.9.1",
-  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v4.9.1/MiConota_v4.9.1.apk",
-  "notes": "Auto-actualizador integrado en 1 toque + firma fija permanente + Motor GNSS Nivel 1 (Kalman ZUPT, Skyplot en vivo, Geoide EGM96, RINEX 3.04)."
+  "versionCode": 15,
+  "versionName": "5.0",
+  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v5.0/MiConota_v5.0.apk",
+  "notes": "Nivel 2 Pro: Conexión Bluetooth directa a antenas GNSS/RTK + Cliente NTRIP (RTCM 3) + Altura de bastón + Error centimétrico ($GNGST) + Botón Fijar punto exterior y alerta bajo techo."
 }
