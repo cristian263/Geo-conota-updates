@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "5.2",
-  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v5.2/MiConota_v5.2.apk",
-  "notes": "Estudio de Reportes Pro + Catálogo PTAP y Multi-Sector (10 plantillas): visor con zoom en el armador, semáforo de estado (Conforme/Alerta/Crítico), parámetros de agua (Cloro/pH/Turbiedad/Color con validación Res. 2115), perfiles de encabezado guardados, vista previa antes de compartir, y nuevas plantillas de Calidad de Agua (PDF/Excel), Bitácora Turno PTAP, Acta de Inspección y Ficha 1 foto/pág."
+  "versionCode": 18,
+  "versionName": "5.3",
+  "apkUrl": "https://github.com/cristian263/Geo-conota-updates/releases/download/v5.3/MiConota_v5.3.apk",
+  "notes": "Monitoreo PTAP Pro: Collage de equipos (2 a 4 fotos en 1 tarjeta sin alterar originales), carpeta Informes en Curso para llenar reportes día a día (guardar borrador y agregar fotos nuevas), y módulo Proceso PTAP (Caudal, Dosif. Insumos, Dosif. Cloro y Turb. Sed/Filtros) en PDF, Word y Excel."
 }
